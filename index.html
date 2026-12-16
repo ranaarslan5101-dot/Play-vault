@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07110c">
+  <title>PLAY VAULT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top"><div class="brand"><span class="logo">PV</span><div><b>PLAY VAULT</b><small>Demo platform</small></div></div><button id="menuBtn" class="menu">☰</button></header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">WELCOME TO</p><h1>PLAY <span>VAULT</span></h1>
+      <p>A clean, mobile-friendly platform preview.</p>
+      <a class="primary" href="#dashboard">Open dashboard</a>
+    </section>
+    <section id="dashboard" class="panel">
+      <div class="section-head"><div><p class="eyebrow">OVERVIEW</p><h2>Dashboard</h2></div><span class="status">DEMO MODE</span></div>
+      <div class="stats"><article><small>Demo balance</small><strong>PKR 0</strong></article><article><small>Deposit requests</small><strong id="depositCount">0</strong></article><article><small>Withdrawal requests</small><strong id="withdrawCount">0</strong></article></div>
+      <div class="actions"><button class="primary" data-open="deposit">Deposit request</button><button class="secondary" data-open="withdraw">Withdrawal request</button></div>
+      <p class="notice">This is a demonstration only. No real deposits, withdrawals, payments, betting, or cash prizes are processed.</p>
+    </section>
+    <section class="panel">
+      <p class="eyebrow">REQUESTS</p><h2>Demo request history</h2>
+      <div id="history" class="history"><p class="empty">No demo requests yet.</p></div>
+    </section>
+    <section id="admin" class="panel">
+      <p class="eyebrow">CONTROL CENTER</p><h2>Admin preview</h2>
+      <p class="muted">A visual preview only. Secure admin login and a real backend have not been configured.</p>
+      <div class="admin-row"><span>Platform status</span><b class="green">Preview active</b></div>
+      <div class="admin-row"><span>Payment integration</span><b>Not connected</b></div>
+      <div class="admin-row"><span>User verification</span><b>Not configured</b></div>
+    </section>
+  </main>
+  <footer>© 2026 PLAY VAULT · Demo build</footer>
+  <dialog id="requestDialog"><form method="dialog" id="requestForm"><button class="close" aria-label="Close">×</button><p class="eyebrow" id="dialogEyebrow">DEMO</p><h2 id="dialogTitle">Request</h2><label for="amount">Amount (PKR)</label><input id="amount" type="number" min="1" max="100000" required placeholder="Enter demo amount"><label for="note">Note (optional)</label><input id="note" maxlength="80" placeholder="Add a note"><p class="notice">Demo only — this will not move real money.</p><button class="primary" type="submit">Save demo request</button></form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
